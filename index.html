@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=devic">
+ <title>My Profile</title>
+ <link rel="stylesheet" href="style.css"
+</head>
+
+<body>
+ <main class="profile-card">
+
+  <h1>My Profile</h1>
+
+ <section>
+  <img src="images/gomame.jpg"
+     art="プロフィール画像"
+     width="200"
+     class="profile-image">
+
+  <p>なかむらみくだよ</p>
+
+  <h2>ABOUT ME</h2>
+    
+  <p>私は現在、プログラミングを勉強しています。</p>
+</section>
+
+<section>
+  <h2>MY HOBBIES</h2>
+
+  <ul>
+    <li>旅行</li>
+    <li>オーバークック</li>
+    <li>音楽を聴く</li>
+</section>
+
+<section>
+  <h2>MESSAGE</h2>
+
+  <button onclick="showMessage()">押してみて</button>
+  <p id="message"></p>
+  <button onclick="changeBackground()">
+  色も変えられるよ
+  </button>
+</section>
+
+<section>
+  <h2>MY FAVORITE COLOR</h2>
+
+  <input
+  type="color"
+  id="colorPicker"
+  value="f7f1e9"
+  onchange="changeMyColor()"
+  >
+</section>
+</main>
+
+<footer>
+  <p>Thank you</p>
+  <P>☆</P>
+</footer>
+
+<script>
+  // 表示するメッセージ //
+  let messages = [
+   "見てくれてありがとう",
+   "私たち今日も頑張っていて偉い",
+   "プログラミングって楽しいね",
+  ];
+
+  // 今何番目のメッセージか
+  let messageIndex = 0;
+
+  // ボタンを押した時の処理　//
+  function showMessage() {
+   document.getElementById("message").textContent = 
+   messages[messageIndex];
+
+  messageIndex++;
+
+   if(messageIndex >=messages.length){
+    messageIndex = 0;
+   }
+  }
+ 
+  let isBlue = false;
+
+  function changeBackground() {
+    if(isBlue === false) {
+      document.body.style.backgroundColor = "#bfe7ea";
+      isBlue = true;
+    } else {
+      document.body.style.backgroundColor = "#fffacd";
+      isBlue = false;
+    }
+  }
+
+  function changeMyColor() {
+    let selectedColor =
+      document.getElementById("colorPicker").value;
+
+    document.body.style.backgroundColor = selectedColor;
+  }
+
+</script>
+
+</body>
+</html>

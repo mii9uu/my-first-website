@@ -1,0 +1,179 @@
+@font-face {
+  font-family:"Zen Maru Gothic";
+  src: url("fonts/Zen_Maru_Gothic/ZenMaruGothic-Regular.ttf") format("truetype");
+  font-weigth: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zen Maru Gothic";
+  src: url("fonts/Zen_Maru_Gothic/ZenMaruGothic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ページ全体 */
+body {
+  margin: 0;
+  background-color: #fffacd;
+  color: #51483f;
+  font-family: "Zen Maru Gothic",sans-serif;
+  line-height:1.8;
+}
+
+/* タイトル部分 */
+header {
+  background-color: #790d16;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* メインタイトル */
+h1 {
+  font-size: 38px;
+  letter-spacing: 4px;
+  color: #6c5544;
+  font-weight: 700;
+}
+
+/* メインコンテンツ */
+main {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* 各セクション */
+section {
+  background-color: #fffdf9;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+}
+
+/* 見出し */
+h2 {
+  color: #a58265;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* リスト */
+li {
+  margin-bottom: 8px;
+}
+
+/* リンク */
+a {
+  color: #a16d4e;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 25px;
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  section {
+    padding: 18px;
+  }
+}
+
+/* プロフィール画像 */
+.profile-image  {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* プロフィールカード */
+.profile-card{
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 35px;
+  background-color: white;
+  border-radius: 24px;
+  box-shadow: 0 8px 25px rgba(0,0,0.12);
+}
+
+/* 見出しをオシャレに */
+.profile-card h1{
+  text-align: center;
+}
+
+/* カード内の写真 */
+.profile-image{
+  display: block;
+  margin: 20px auto;
+}
+
+/* ボタンのデザイン */
+button{
+  background-color: #ffdab9;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+/* マウスを乗せた時 */
+button:hover{
+  background-color: #ffa07a;
+  transform: scale(1.05);
+  opacity: 0.8;
+}
+
+/* ボタン押した時の動き */
+button:active{
+  transform:scale(0.95);
+}
+
+/* footerのデザイン　*/
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 25px;
+  color: #ffdab9;
+  font-size: 14px;
+  border-top: none;
+}
+
+footer p {
+  transition: 0.3s
+}
+
+footer p:hover {
+  color: #ffa07a;
+}
+
+/* スマホ用のデザイン　*/
+@media (max-width: 600px) {
+  .profile-card{
+    margin: 15px;
+    padding: 20px;
+  }
+  
+  h1{
+    font-size: 28px;
+  }
+
+  .profile-image{
+    width: 150px;
+    heigth: 150px;
+  }
+}
